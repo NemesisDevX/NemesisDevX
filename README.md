@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v13.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 13 verified upstream engineering merges" /></a>
+  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v13.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 16 verified upstream engineering merges" /></a>
 
   <h1>Abdelrahman Darwish <sub>· NemesisDevX</sub></h1>
   <p><strong>Flutter / Dart · Developer Tooling · Backend Engineering</strong></p>
-  <p>Independent developer in Egypt. <strong>13 engineering pull requests merged upstream</strong> across five public repositories: Flutter, Dart-Code, Flutter DevTools, Dart tooling, and Apple-maintained Pkl Neovim. Real fixes, regression tests and external maintainer reviews. One published Flutter Android app.</p>
+  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>16 engineering PRs merged upstream</strong> across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim. Creator of the published Android app Tasbehati.</p>
 
   <p>
     <a href="https://nemesisdevx.github.io/"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
@@ -12,7 +12,7 @@
     <a href="https://play.google.com/store/apps/details?id=com.tasbehati.ai.pr"><strong>ANDROID APP ↗</strong></a> &nbsp;·&nbsp;
     <a href="mailto:abdelrhmanmahrous386@gmail.com"><strong>EMAIL ↗</strong></a>
   </p>
-  <p><sub>Available for paid remote engineering roles and contracts. Open-source contributions do not imply employment with upstream organizations.</sub></p>
+  <p><sub>Open to paid remote Flutter/Dart roles, mobile engineering, and developer-tooling contracts. Open-source contributions do not imply employment with upstream organizations.</sub></p>
 </div>
 
 ---
@@ -29,13 +29,15 @@
 
 **05 — [Dart Tools unified analytics API](https://github.com/dart-lang/tools/pull/2806)** · Added fallbackRootTool support to environment resolution, tested precedence and contract cases, and incorporated keertip's review.
 
+**06 — [Dart-Code SDK setup coverage](https://github.com/Dart-Code/Dart-Code/pull/6434)** · Tested adding the Flutter SDK to PATH and Dart SDK delegation, including Windows success and failure cases.
+
 <sub>Featured by engineering impact, reviewer evidence and relevance to developer tooling — not by date or size. Contributions do not imply employment with upstream maintainers.</sub>
 
 ---
 
-## Merged upstream · 13 verified engineering PRs
+## Merged upstream · 16 verified engineering PRs
 
-**Verified on 12 November 2026:** 13 upstream engineering PRs merged across five public repositories. Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+**Verified on 25 November 2026:** 16 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **17 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
 
 | Rank | Upstream contribution | Problem solved |
 | :---: | :--- | :--- |
@@ -53,9 +55,13 @@
 | **12** | [Dart-Code #6332 · Package command testing](https://github.com/Dart-Code/Dart-Code/pull/6332) | Add package-command and pubspec watcher regression coverage |
 | **13** | [Dart-Code #6324 · Project creation tests](https://github.com/Dart-Code/Dart-Code/pull/6324) | Cover template selection, SDK config, cancellation, validation and error paths |
 
+| **14** | [Dart-Code #6434 · SDK PATH tests](https://github.com/Dart-Code/Dart-Code/pull/6434) | Cover Flutter path setup, Dart SDK routing and Windows command outcomes |
+| **15** | [Dart Tools #2797 · Version constraints](https://github.com/dart-lang/tools/pull/2797) | Handle empty constraints in `VersionUnion.difference` |
+| **16** | [Dart Tools #2763 · Pool timeouts](https://github.com/dart-lang/tools/pull/2763) | Keep timeouts working on subsequent resource requests |
+
 <sub>Engineering PRs only. An additional merged entry in a curated AI-apps directory is intentionally excluded. Open, approved or pending PRs are also excluded. AI assistance was disclosed to reviewers where applicable; upstream commits and reviews are independently verifiable.</sub>
 
-## Engineering case studies — five merged, two human-approved but still open
+## Engineering case studies
 
 | Root cause / user impact | Fix and verification | Public evidence |
 | :--- | :--- | :--- |
@@ -64,8 +70,8 @@
 | **Dart Tools analytics:** shared components could not cleanly propagate their root tool when DASH__TOOL was absent or invalid. | Add fallbackRootTool to environment resolution with precedence/contract tests; approved by keertip and merged **12 Nov 2026**. | [#2806](https://github.com/dart-lang/tools/pull/2806) |
 | **Dart-Code DTD WebSockets:** pending RPCs hung on disconnect and sends could target closed/connecting sockets. | Settle outstanding requests, guard socket state, handle shutdown races; approved and merged **9 Nov 2026**. | [#6367](https://github.com/Dart-Code/Dart-Code/pull/6367) |
 | **Flutter Web slider accessibility:** newly enabled slider roles could expose incorrect initial values to screen readers. | Initialize semantics values at role attachment; focused regression and upstream review; merged **4 Nov 2026**. | [#195564](https://github.com/flutter/flutter/pull/195564) |
-| **Flutter Web scroll semantics (approved; not merged):** stale offsets could activate the wrong list row after a list shrank. | Corrected scroll semantics with reviewer-validated [before](https://flutter-demo-93-before.web.app) / [after](https://flutter-demo-93-after.web.app) demos. | [#195578 · open](https://github.com/flutter/flutter/pull/195578) |
-| **Dart pool timeouts (approved; not merged):** pending resource requests could stop timing out on repeated attempts. | Restore repeatable timeout behavior and cover it in tests; awaiting maintainer merge. | [#2763 · open](https://github.com/dart-lang/tools/pull/2763) |
+| **Flutter Web scroll semantics (separate from merged work):** stale offsets could activate the wrong list row after a list shrank. | Corrected scroll semantics with reviewer-validated [before](https://flutter-demo-93-before.web.app) / [after](https://flutter-demo-93-after.web.app) demos. | [#195578 · review history](https://github.com/flutter/flutter/pull/195578) |
+| **Dart pool timeouts:** pending resource requests could stop timing out on repeated attempts. | Restore repeatable timeout behavior and cover it in tests. | [#2763 · merged](https://github.com/dart-lang/tools/pull/2763) |
 
 **My workflow:** reproduce a real failure → add focused regression coverage → fix the smallest safe path → run executable tests and static checks → address maintainer review. This is also how I approach Flutter apps and backend APIs.
 
@@ -86,18 +92,9 @@ A **published Flutter Android application** for Quran reading, adhkar, tasbih, p
 | **Integrations** | Firebase, REST APIs, and mobile ads |
 | **Testing** | Focused regressions, release checks, and device validation |
 
-## Current upstream review queue
+## Work under review
 
-**Snapshot as of 12 November 2026.** This is a short list of still-open work — separate from the thirteen verified upstream merges.
-
-| Status | Pull request |
-| :--- | :--- |
-| **Human-approved · open** | [Flutter #195578 — scrolling semantics](https://github.com/flutter/flutter/pull/195578) |
-| **Human-approved · open** | [dart-lang/tools #2763 — pool timeouts](https://github.com/dart-lang/tools/pull/2763) |
-| **Under review · open** | [flutter/core-packages #49 — multicast_dns IPv4 interfaces](https://github.com/flutter/core-packages/pull/49) |
-| **Under review · open** | [flutter/devtools #10063 — extension build-size optimization](https://github.com/flutter/devtools/pull/10063) |
-
-[Browse the full open PR list](https://github.com/pulls?q=is%3Apr+author%3ANemesisDevX+is%3Aopen) · An approval or green CI is **not** a merge.
+[Browse open upstream PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3ANemesisDevX). Open PRs and approvals are not counted as merges.
 
 ## Selected engineering projects
 
@@ -139,5 +136,5 @@ A **published Flutter Android application** for Quran reading, adhkar, tasbih, p
 <div align="center">
   <hr />
   <p><strong>Less noise. More code. More reproducible evidence.</strong></p>
-  <p><a href="https://nemesisdevx.github.io/">NEMESIS / Engineering</a> · <a href="https://nemesisdevx.github.io/assets/Abdelrahman_Darwish_Engineering_CV_2026.pdf">Resume (PDF)</a> · <a href="https://nemesisdevx.github.io/portfolio.html">Detailed case studies</a> · <a href="mailto:abdelrhmanmahrous386@gmail.com">Email me</a> · <a href="https://wa.me/201067475499">WhatsApp</a></p>
+  <p><a href="https://nemesisdevx.github.io/">NEMESIS / Engineering</a> · <a href="https://nemesisdevx.github.io/assets/Abdelrahman_Darwish_Engineering_CV_2026.pdf">Resume (PDF)</a> · <a href="https://nemesisdevx.github.io/work.html#case-studies">Detailed case studies</a> · <a href="mailto:abdelrhmanmahrous386@gmail.com">Email me</a> · <a href="https://wa.me/201067475499">WhatsApp</a></p>
 </div>
