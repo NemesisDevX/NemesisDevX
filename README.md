@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v13.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 17 verified upstream engineering merges" /></a>
+  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 18 upstream merges: 17 engineering PRs and one directory listing" /></a>
 
   <h1>Abdelrahman Darwish <sub>· NemesisDevX</sub></h1>
   <p><strong>Flutter / Dart · Developer Tooling · Backend Engineering</strong></p>
-  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>17 engineering PRs merged upstream</strong> across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim. Creator of the published Android app Tasbehati.</p>
+  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>18 PRs merged upstream</strong>: 17 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
 
   <p>
     <a href="https://nemesisdevx.github.io/"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
@@ -39,7 +39,7 @@
 
 ## Merged upstream · 17 verified engineering PRs
 
-**Verified on 30 November 2026:** 17 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **18 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+**Verified on 30 November 2026:** 17 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **18 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
 
 | Rank | Upstream contribution | Problem solved |
 | :---: | :--- | :--- |
