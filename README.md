@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 18 upstream merges: 17 engineering PRs and one directory listing" /></a>
+  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 22 upstream merges: 21 engineering PRs and one directory listing" /></a>
 
   <h1>Abdelrahman Darwish <sub>· NemesisDevX</sub></h1>
   <p><strong>Flutter / Dart · Developer Tooling · Backend Engineering</strong></p>
-  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>18 PRs merged upstream</strong>: 17 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
+  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>22 PRs merged upstream</strong>: 21 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
 
   <p>
     <a href="https://nemesisdevx.github.io/"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
@@ -37,9 +37,9 @@
 
 ---
 
-## Merged upstream · 17 verified engineering PRs
+## Merged upstream · 21 verified engineering PRs
 
-**Verified on 30 November 2026:** 17 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **18 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+**Verified on 8 December 2026:** 21 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **22 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
 
 | Rank | Upstream contribution | Problem solved |
 | :---: | :--- | :--- |
@@ -60,6 +60,10 @@
 | **15** | [Dart-Code #6434 · SDK PATH tests](https://github.com/Dart-Code/Dart-Code/pull/6434) | Cover Flutter path setup, Dart SDK routing and Windows command outcomes |
 | **16** | [Dart Tools #2797 · Version constraints](https://github.com/dart-lang/tools/pull/2797) | Handle empty constraints in `VersionUnion.difference` |
 | **17** | [Dart Tools #2763 · Pool timeouts](https://github.com/dart-lang/tools/pull/2763) | Keep timeouts working on subsequent resource requests |
+| **18** | [Dart-Code #6568 · Overlapping-ID test spawns](https://github.com/Dart-Code/Dart-Code/pull/6568) | Cut repeated `dart test` launches in the overlapping-IDs test while still asserting the full tree |
+| **19** | [Dart-Code #6567 · closeFile test cycles](https://github.com/Dart-Code/Dart-Code/pull/6567) | Reduce open/close cycles in the helpers closeFile test |
+| **20** | [Dart-Code #6566 · LSP passthrough tests](https://github.com/Dart-Code/Dart-Code/pull/6566) | Reduce passthrough LSP provider tests to smoke checks |
+| **21** | [Dart-Code #6562 · Test discovery suite time](https://github.com/Dart-Code/Dart-Code/pull/6562) | Speed up test discovery integration tests |
 
 <sub>Engineering PRs only. An additional merged entry in a curated AI-apps directory is intentionally excluded. Open, approved or pending PRs are also excluded. AI assistance was disclosed to reviewers where applicable; upstream commits and reviews are independently verifiable.</sub>
 
