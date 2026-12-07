@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">NemesisDevX — Abdelrahman Darwish — Built to ship. Proven in code.</title>
-  <desc id="desc">Engineering portfolio banner: 18 public upstream merges, including 17 engineering PRs and one directory listing.</desc>
+  <desc id="desc">Engineering portfolio banner: 22 public upstream merges, including 21 engineering PRs and one directory listing.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2=".85">
       <stop stop-color="#090b10"/>
@@ -85,10 +85,10 @@
   <rect x="863" y="55" width="8" height="8" rx="2" fill="#f05268"/>
   <text x="883" y="63" fill="#e8d8dc" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4">MERGED UPSTREAM</text>
   <text x="883" y="84" fill="#a9979f" font-family="Arial,Helvetica,sans-serif" font-size="11.3" letter-spacing="1.2">FLUTTER · DEVTOOLS · DART · PKL</text>
-  <text x="867" y="200" fill="#fff9f8" font-family="Arial,Helvetica,sans-serif" font-size="126" font-weight="800" letter-spacing="-10">18</text>
+  <text x="867" y="200" fill="#fff9f8" font-family="Arial,Helvetica,sans-serif" font-size="126" font-weight="800" letter-spacing="-10">22</text>
   <path d="M1030 177L1046 191L1076 157" fill="none" stroke="#ff536d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M866 212H1123" stroke="#77414e" stroke-opacity=".7"/>
-  <text x="867" y="237" fill="#f77688" font-family="Arial,Helvetica,sans-serif" font-size="11.8" font-weight="700" letter-spacing="1.2">17 ENGINEERING PRs</text>
+  <text x="867" y="237" fill="#f77688" font-family="Arial,Helvetica,sans-serif" font-size="11.8" font-weight="700" letter-spacing="1.2">21 ENGINEERING PRs</text>
   <text x="867" y="257" fill="#aa9aa0" font-family="Arial,Helvetica,sans-serif" font-size="10.5" letter-spacing=".7">+ 1 DIRECTORY LISTING</text>
   <rect x="1160" y="50" width="8" height="8" rx="2" fill="#f8536b" opacity=".55"/>
   <rect x="1174" y="50" width="8" height="8" rx="2" fill="#f8536b" opacity=".27"/>
