@@ -1,9 +1,10 @@
 <div align="center">
-  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 22 upstream merges: 21 engineering PRs and one directory listing" /></a>
+  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 27 upstream merges: 26 engineering PRs and one directory listing" /></a>
 
   <h1>Abdelrahman Darwish <sub>· NemesisDevX</sub></h1>
   <p><strong>Flutter / Dart · Developer Tooling · Backend Engineering</strong></p>
-  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>22 PRs merged upstream</strong>: 21 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
+  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>27 PRs merged upstream</strong>: 26 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
+  <p><strong>19 merged PRs in Dart-Code</strong> &nbsp;·&nbsp; 9 linked to the v3.150.0 milestone</p>
 
   <p>
     <a href="https://nemesisdevx.github.io/"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
@@ -33,13 +34,17 @@
 
 **07 — [Dart-Code SDK setup coverage](https://github.com/Dart-Code/Dart-Code/pull/6434)** · Tested adding the Flutter SDK to PATH and Dart SDK delegation, including Windows success and failure cases.
 
+**08 — [Dart-Code SDK Language Status](https://github.com/Dart-Code/Dart-Code/pull/6586)** · Improved pinned and flyout SDK labels in VS Code, including Flutter-derived Dart versions and missing-version handling. Approved after maintainer review and visual verification in Dart and Flutter workspaces.
+
 <sub>Featured by engineering impact, reviewer evidence and relevance to developer tooling — not by date or size. Contributions do not imply employment with upstream maintainers.</sub>
 
 ---
 
-## Merged upstream · 21 verified engineering PRs
+## Merged upstream · 26 verified engineering PRs
 
-**Verified on 8 December 2026:** 21 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **22 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+**Verified on 10 December 2026:** 26 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **27 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+
+**Dart-Code milestone:** 19 merged contributions, including [10 PRs in the v3.148.0 release notes](https://dartcode.org/releases/v3-148/) and [9 merged PRs linked to v3.150.0](https://github.com/Dart-Code/Dart-Code/pulls?q=is%3Apr+is%3Amerged+author%3ANemesisDevX+milestone%3Av3.150.0). Milestone membership is not a claim that the next release has shipped.
 
 | Rank | Upstream contribution | Problem solved |
 | :---: | :--- | :--- |
@@ -64,6 +69,11 @@
 | **19** | [Dart-Code #6567 · closeFile test cycles](https://github.com/Dart-Code/Dart-Code/pull/6567) | Reduce open/close cycles in the helpers closeFile test |
 | **20** | [Dart-Code #6566 · LSP passthrough tests](https://github.com/Dart-Code/Dart-Code/pull/6566) | Reduce passthrough LSP provider tests to smoke checks |
 | **21** | [Dart-Code #6562 · Test discovery suite time](https://github.com/Dart-Code/Dart-Code/pull/6562) | Speed up test discovery integration tests |
+| **22** | [Dart-Code #6586 · SDK Language Status](https://github.com/Dart-Code/Dart-Code/pull/6586) | Show descriptive Dart/Flutter SDK version labels and handle version sentinels and missing values |
+| **23** | [Dart-Code #6578 · Hover provider](https://github.com/Dart-Code/Dart-Code/pull/6578) | Retain LSP smoke coverage and add real client-side DartDoc middleware coverage |
+| **24** | [Dart-Code #6580 · Completion provider](https://github.com/Dart-Code/Dart-Code/pull/6580) | Remove upstream-duplicated tests while preserving middleware, acceptance, and import-insertion coverage |
+| **25** | [Dart-Code #6579 · Workspace symbols](https://github.com/Dart-Code/Dart-Code/pull/6579) | Keep integration smoke coverage for the LSP passthrough and remove redundant tests |
+| **26** | [Dart-Code #6593 · Flutter test configuration](https://github.com/Dart-Code/Dart-Code/pull/6593) | Verify explicit launch-program precedence without an unnecessary Flutter test process |
 
 <sub>Engineering PRs only. An additional merged entry in a curated AI-apps directory is intentionally excluded. Open, approved or pending PRs are also excluded. AI assistance was disclosed to reviewers where applicable; upstream commits and reviews are independently verifiable.</sub>
 
@@ -77,6 +87,7 @@
 | **Dart-Code DTD WebSockets:** pending RPCs hung on disconnect and sends could target closed/connecting sockets. | Settle outstanding requests, guard socket state, handle shutdown races; approved and merged **9 Nov 2026**. | [#6367](https://github.com/Dart-Code/Dart-Code/pull/6367) |
 | **Flutter Web slider accessibility:** newly enabled slider roles could expose incorrect initial values to screen readers. | Initialize semantics values at role attachment; focused regression and upstream review; merged **4 Nov 2026**. | [#195564](https://github.com/flutter/flutter/pull/195564) |
 | **Flutter Web list accessibility:** stale offsets could activate the wrong list row after a list shrank. | Corrected scroll semantics with reviewer-validated [before](https://flutter-demo-93-before.web.app) / [after](https://flutter-demo-93-after.web.app) demos; merged **30 Nov 2026**. | [#195578 · merged](https://github.com/flutter/flutter/pull/195578) |
+| **Dart-Code SDK Language Status:** pinned SDK labels lacked context about the SDK kind. | Combined version labels with sentinel handling and tests; maintainer-verified in VS Code and merged **9 Dec 2026**. | [#6586 · merged](https://github.com/Dart-Code/Dart-Code/pull/6586) |
 | **Dart pool timeouts:** pending resource requests could stop timing out on repeated attempts. | Restore repeatable timeout behavior and cover it in tests. | [#2763 · merged](https://github.com/dart-lang/tools/pull/2763) |
 
 **My workflow:** reproduce a real failure → add focused regression coverage → fix the smallest safe path → run executable tests and static checks → address maintainer review. This is also how I approach Flutter apps and backend APIs.
