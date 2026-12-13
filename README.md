@@ -11,7 +11,7 @@
     <a href="https://nemesisdevx.github.io/work.html"><strong>CASE STUDIES ↗</strong></a> &nbsp;·&nbsp;
     <a href="https://nemesisdevx.github.io/assets/Abdelrahman_Darwish_Engineering_CV_2026.pdf"><strong>RESUME (PDF) ↗</strong></a> &nbsp;·&nbsp;
     <a href="https://play.google.com/store/apps/details?id=com.tasbehati.ai.pr"><strong>ANDROID APP ↗</strong></a> &nbsp;·&nbsp;
-    <a href="mailto:abdelrhmanmahrous386@gmail.com"><strong>EMAIL ↗</strong></a>
+    <a href="mailto:contact@nemvyra.com"><strong>EMAIL ↗</strong></a>
   </p>
   <p><sub>Open to paid remote Flutter/Dart roles, mobile engineering, and developer-tooling contracts. Open-source contributions do not imply employment with upstream organizations.</sub></p>
 </div>
@@ -142,7 +142,7 @@ A **published Flutter Android application** for Quran reading, adhkar, tasbih, p
 
 | Contact | Direct link |
 | :--- | :--- |
-| **Email** | [abdelrhmanmahrous386@gmail.com](mailto:abdelrhmanmahrous386@gmail.com) |
+| **Email** | [contact@nemvyra.com](mailto:contact@nemvyra.com) |
 | **Phone** | [+20 10 6747 5499](tel:+201067475499) |
 | **WhatsApp** | [Chat on WhatsApp](https://wa.me/201067475499) |
 | **Telegram** | [Chat by phone number](https://t.me/+201067475499) |
@@ -153,5 +153,5 @@ A **published Flutter Android application** for Quran reading, adhkar, tasbih, p
 <div align="center">
   <hr />
   <p><strong>Less noise. More code. More reproducible evidence.</strong></p>
-  <p><a href="https://nemesisdevx.github.io/">NEMESIS / Engineering</a> · <a href="https://nemesisdevx.github.io/assets/Abdelrahman_Darwish_Engineering_CV_2026.pdf">Resume (PDF)</a> · <a href="https://nemesisdevx.github.io/work.html#case-studies">Detailed case studies</a> · <a href="mailto:abdelrhmanmahrous386@gmail.com">Email me</a> · <a href="https://wa.me/201067475499">WhatsApp</a></p>
+  <p><a href="https://nemesisdevx.github.io/">NEMESIS / Engineering</a> · <a href="https://nemesisdevx.github.io/assets/Abdelrahman_Darwish_Engineering_CV_2026.pdf">Resume (PDF)</a> · <a href="https://nemesisdevx.github.io/work.html#case-studies">Detailed case studies</a> · <a href="mailto:contact@nemvyra.com">Email me</a> · <a href="https://wa.me/201067475499">WhatsApp</a></p>
 </div>
