@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 27 upstream merges: 26 engineering PRs and one directory listing" /></a>
+  <a href="https://nemesisdevx.github.io/"><img src="./assets/nemesis-banner-v14.svg" width="100%" alt="NEMESIS / Engineering — Abdelrahman Darwish — 31 upstream merges: 30 engineering PRs and one directory listing" /></a>
 
   <h1>Abdelrahman Darwish <sub>· NemesisDevX</sub></h1>
   <p><strong>Flutter / Dart · Developer Tooling · Backend Engineering</strong></p>
-  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>27 PRs merged upstream</strong>: 26 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
-  <p><strong>19 merged PRs in Dart-Code</strong> &nbsp;·&nbsp; 9 linked to the v3.150.0 milestone</p>
+  <p>Flutter/Dart developer based in Egypt. I ship Android apps and fix the tools developers use to build and test them. <strong>31 PRs merged upstream</strong>: 30 engineering contributions across Flutter, Dart Code, Flutter DevTools, Dart tooling, and Apple’s Pkl Neovim, plus one directory listing. Creator of the published Android app Tasbehati.</p>
+  <p><strong>22 merged PRs in Dart-Code</strong> &nbsp;·&nbsp; 3 merged PRs in Flutter Framework</p>
 
   <p>
     <a href="https://nemesisdevx.github.io/"><strong>PORTFOLIO ↗</strong></a> &nbsp;·&nbsp;
@@ -19,6 +19,8 @@
 ---
 
 ### Featured engineering work · Start here
+
+**Latest — [Flutter #196016 · Sliver accessibility](https://github.com/flutter/flutter/pull/196016)** · Merged 23 December 2026. Prevents fully occluded pinned headers from remaining in the accessibility traversal; 37/37 tests reported passing in the PR.
 
 **01 — [Flutter Web list accessibility](https://github.com/flutter/flutter/pull/195578)** · Fixed clicks activating the wrong row after a scrolled list shrank. An upstream reviewer reproduced the fix in [before/after browser builds](https://github.com/flutter/flutter/pull/195578#pullrequestreview-5758459257).
 
@@ -40,11 +42,11 @@
 
 ---
 
-## Merged upstream · 26 verified engineering PRs
+## Merged upstream · 30 verified engineering PRs
 
-**Verified on 10 December 2026:** 26 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **27 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
+**Verified on 23 December 2026:** 30 upstream engineering PRs merged across five public repositories. A separate curated directory entry brings the total to **31 public upstream merges**. [Verify on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ANemesisDevX+-user%3ANemesisDevX). Links open the actual code, discussion and merge record. Ranked subjectively by technical depth, downstream impact and regression evidence — not merge date.
 
-**Dart-Code milestone:** 19 merged contributions, including [10 PRs in the v3.148.0 release notes](https://dartcode.org/releases/v3-148/) and [9 merged PRs linked to v3.150.0](https://github.com/Dart-Code/Dart-Code/pulls?q=is%3Apr+is%3Amerged+author%3ANemesisDevX+milestone%3Av3.150.0). Milestone membership is not a claim that the next release has shipped.
+**Dart-Code milestone:** 22 merged contributions, including [10 PRs in the v3.148.0 release notes](https://dartcode.org/releases/v3-148/) and the [v3.150.0 release notes](https://dartcode.org/releases/v3-150/).
 
 | Rank | Upstream contribution | Problem solved |
 | :---: | :--- | :--- |
@@ -74,6 +76,11 @@
 | **24** | [Dart-Code #6580 · Completion provider](https://github.com/Dart-Code/Dart-Code/pull/6580) | Remove upstream-duplicated tests while preserving middleware, acceptance, and import-insertion coverage |
 | **25** | [Dart-Code #6579 · Workspace symbols](https://github.com/Dart-Code/Dart-Code/pull/6579) | Keep integration smoke coverage for the LSP passthrough and remove redundant tests |
 | **26** | [Dart-Code #6593 · Flutter test configuration](https://github.com/Dart-Code/Dart-Code/pull/6593) | Verify explicit launch-program precedence without an unnecessary Flutter test process |
+
+| **27** | [Dart-Code #6588 · Duplicate test names](https://github.com/Dart-Code/Dart-Code/pull/6588) | Reduce test launches and add model-level merge coverage |
+| **28** | [Dart-Code #6563 · External editors](https://github.com/Dart-Code/Dart-Code/pull/6563) | Add command regression coverage |
+| **29** | [Dart-Code #6572 · Flutter project creation](https://github.com/Dart-Code/Dart-Code/pull/6572) | Make platform selection project-scoped |
+| **30** | [Flutter #196016 · Sliver accessibility](https://github.com/flutter/flutter/pull/196016) | Exclude fully occluded pinned headers from semantics while preserving explicit semantics contracts |
 
 <sub>Engineering PRs only. An additional merged entry in a curated AI-apps directory is intentionally excluded. Open, approved or pending PRs are also excluded. AI assistance was disclosed to reviewers where applicable; upstream commits and reviews are independently verifiable.</sub>
 
